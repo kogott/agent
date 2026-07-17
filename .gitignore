@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Node
+node_modules/
+frontend/dist/
+
+# Docker
+.docker/
+
+# Alembic
+alembic/versions/*.pyc
+
+# temp
+tmp/
+temp/
+
+# 本地覆盖文件
+docker-compose.override.yml
+
+# 本地环境（确保路径匹配 backend/.env）
+backend/.env
+
+# 备份和临时文件
+*.bak
+*.orig

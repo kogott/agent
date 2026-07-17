@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env (不要将 .env 打包进镜像)
+.env
+.env.local
+.env.production
+
+# Tests (生产镜像不需要测试)
+backend/tests/
+backend/.pytest_cache/
+backend/htmlcov/
+backend/.coverage
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Node (前端在 build stage 已处理)
+frontend/node_modules/
+frontend/dist/
+
+# Docker
+.docker/
+
+# temp
+tmp/
+temp/
